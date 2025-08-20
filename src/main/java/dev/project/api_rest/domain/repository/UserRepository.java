@@ -6,6 +6,7 @@ import org.springframework.stereotype.Repository;
 import dev.project.api_rest.domain.model.User;
 
 @Repository
-public interface UserRepository extends JpaRepository<User,Long>{
-    
+public interface UserRepository extends JpaRepository<User, Long> {
+
+    boolean existsByAccountNumber(String numberAccount);
 }
